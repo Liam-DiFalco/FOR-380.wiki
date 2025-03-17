@@ -27,6 +27,11 @@
 Kerckhoffs gave a practical, experience-based approach, including some design principles for military ciphers:
 
 1. System must be practically, if not mathematically, indecipherable
-2. it must not be required to be secret, and it must be able to fall into the hands of the enemy without inconvienency
-3. Its key must be communicable and retainable without the help of written notes and changeable or modifiable at the will of the correspondants
+2. it must not be required to be secret, and it must be able to fall into the hands of the enemy without inconvenience
+3. Its key must be communicable and retainable without the help of written notes and changeable or modifiable at the will of the correspondents
 4. It is necessary, given the circumstances that command its application, the system be easy to use, requiring neither mental strain nor the knowledge of a long series of rules to observe
+
+**Symmetric and Asymmetric**
+Symmetric: Uses a pair of keys, key one for encrpytion and key two for decrpytion
+
+Asymmetric: Uses one key for encryption and decrpytion
