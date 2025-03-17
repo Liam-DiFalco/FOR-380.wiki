@@ -61,6 +61,7 @@ Two requirements for secure use:
 
 **Asymmetric Encryption**
 * Public Key cryptography, also known as asymmetric cryptography, is a class of cryptographic protocols based on algorithms that require two separate keys, one of which is secrete or private and one of which is public. Although the keys are different, they are mathematically linked.
-  * The keys can be used in two ways:
+  * **The keys can be used in two ways:**
     * Either one user utilize first key for encryption and the second user utilizes the second key for decryption
-    * Or both users combines both keys to get one key used for both encryption and decrpytion
+    * Or both users combines both keys to get one key used for both encryption and decryption
+
