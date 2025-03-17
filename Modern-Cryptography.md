@@ -32,6 +32,7 @@ Kerckhoffs gave a practical, experience-based approach, including some design pr
 4. It is necessary, given the circumstances that command its application, the system be easy to use, requiring neither mental strain nor the knowledge of a long series of rules to observe
 
 **Symmetric and Asymmetric**
+
 Symmetric: Uses a pair of keys, key one for encrpytion and key two for decrpytion
 
 Asymmetric: Uses one key for encryption and decrpytion
