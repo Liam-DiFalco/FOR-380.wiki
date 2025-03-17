@@ -66,10 +66,10 @@ Two requirements for secure use:
 
 **XOR**
 
-XOR Operation
-
 ![image](https://github.com/user-attachments/assets/b5fe8929-9b97-42bb-8dc9-173a4dc6e210)
 
 ![image](https://github.com/user-attachments/assets/6b759782-5ae3-48c6-ae67-22ff0ea90249)
 
-**This is the heart of most cryptographic algorithms 
+**This is the heart of most cryptographic algorithms**
+
+
