@@ -54,7 +54,6 @@ Kerckhoffs gave a practical, experience-based approach, including some design pr
 **Symmetric Encryption**
 * The universal technique for providing confidentiality for transmitted or stored data
 * also referred to as conventional encryption or single-key encryption
-
 Two requirements for secure use:
 * Needs a strong encryption algorithm
 * Sender and receiver must have obtained copies of the secret key in a secure fashion and must keep the key secure
@@ -65,3 +64,9 @@ Two requirements for secure use:
     * Either one user utilize first key for encryption and the second user utilizes the second key for decryption
     * Or both users combines both keys to get one key used for both encryption and decryption
 
+**XOR**
+XOR Operation
+![image](https://github.com/user-attachments/assets/6b759782-5ae3-48c6-ae67-22ff0ea90249)
+![image](https://github.com/user-attachments/assets/b5fe8929-9b97-42bb-8dc9-173a4dc6e210)
+
+**This is the heart of most cryptographic algorithms 
