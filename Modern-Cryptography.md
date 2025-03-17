@@ -33,6 +33,6 @@ Kerckhoffs gave a practical, experience-based approach, including some design pr
 
 **Symmetric and Asymmetric**
 
-Symmetric: Uses a pair of keys, key one for encrpytion and key two for decrpytion
+Symmetric: Uses a pair of keys, key one for encryption and key two for decryption
 
-Asymmetric: Uses one key for encryption and decrpytion
+Asymmetric: Uses one key for encryption and decryption
