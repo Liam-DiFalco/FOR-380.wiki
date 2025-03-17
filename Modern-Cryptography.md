@@ -36,3 +36,17 @@ Kerckhoffs gave a practical, experience-based approach, including some design pr
 Symmetric: Uses a pair of keys, key one for encryption and key two for decryption
 
 Asymmetric: Uses one key for encryption and decryption
+
+**Cryptographic systems are categorized according to:
+
+1. The operation used in transferring plaintext to ciphertext:
+* **Substitution:** each element in the plaintext is mapped to another element
+* **Transposition:** the elements in the plaintext are rearranged
+
+2. Number of keys used:
+* **Symmetric** (private-key): one key is used through the process
+* **Asymmetric** (public key): Two keys are used
+
+3. The way plaintext is processed: 
+* **Block Cipher**: inputs are processed one block at a time, producing a corresponding output block
+* **stream cipher**: Stream cipher: Inputs are processed continuously, producing one element at a time
