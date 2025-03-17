@@ -65,6 +65,7 @@ Two requirements for secure use:
     * Or both users combines both keys to get one key used for both encryption and decryption
 
 **XOR**
+
 XOR Operation
 
 ![image](https://github.com/user-attachments/assets/b5fe8929-9b97-42bb-8dc9-173a4dc6e210)
