@@ -37,7 +37,7 @@ Symmetric: Uses a pair of keys, key one for encryption and key two for decryptio
 
 Asymmetric: Uses one key for encryption and decryption
 
-**Cryptographic systems are categorized according to:
+**Cryptographic systems are categorized according to:**
 
 1. The operation used in transferring plaintext to ciphertext:
 * **Substitution:** each element in the plaintext is mapped to another element
