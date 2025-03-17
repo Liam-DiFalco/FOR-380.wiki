@@ -31,12 +31,6 @@ Kerckhoffs gave a practical, experience-based approach, including some design pr
 3. Its key must be communicable and retainable without the help of written notes and changeable or modifiable at the will of the correspondents
 4. It is necessary, given the circumstances that command its application, the system be easy to use, requiring neither mental strain nor the knowledge of a long series of rules to observe
 
-**Symmetric and Asymmetric**
-
-Symmetric: Uses a pair of keys, key one for encryption and key two for decryption
-
-Asymmetric: Uses one key for encryption and decryption
-
 **Cryptographic systems are categorized according to:**
 
 1. The operation used in transferring plaintext to ciphertext:
@@ -44,9 +38,29 @@ Asymmetric: Uses one key for encryption and decryption
 * **Transposition:** the elements in the plaintext are rearranged
 
 2. Number of keys used:
-* **Symmetric** (private-key): one key is used through the process
+* **Symmetric** (private-key): one key is used through the process (faster)
 * **Asymmetric** (public key): Two keys are used
 
 3. The way plaintext is processed: 
 * **Block Cipher**: inputs are processed one block at a time, producing a corresponding output block
 * **stream cipher**: Stream cipher: Inputs are processed continuously, producing one element at a time
+
+**Mono-alphabetic Cipher**
+* Basic form of substitution ciphers where letters are Jumbled arbitrarily
+* Each Plaintext letter maps to a different random ciphertext latter
+* key is 26 letters long
+* there are 26! = 4x10^26 possible keys
+
+**Symmetric Encryption**
+* The universal technique for providing confidentiality for transmitted or stored data
+* also referred to as conventional encryption or single-key encryption
+
+Two requirements for secure use:
+* Needs a strong encryption algorithm
+* Sender and receiver must have obtained copies of the secret key in a secure fashion and must keep the key secure
+
+**Asymmetric Encryption**
+* Public Key cryptography, also known as asymmetric cryptography, is a class of cryptographic protocols based on algorithms that require two separate keys, one of which is secrete or private and one of which is public. Although the keys are different, they are mathematically linked.
+  * The keys can be used in two ways:
+    * Either one user utilize first key for encryption and the second user utilizes the second key for decryption
+    * Or both users combines both keys to get one key used for both encryption and decrpytion
