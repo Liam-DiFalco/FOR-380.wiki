@@ -24,4 +24,26 @@ Key used to do the encrpytion (Full Volume Encryption Key (FVEK) and or TWEAK ke
 Administrative Command prompt:
 
 manage-bde.exe -protectors -get Z: -Type recoverypassword
-* Replace Z with the drive letter of the encrypted file
+* Replace "Z" with the drive letter of the encrypted volume
+
+To Obtain all "protectors" for a volume, simply remove the -type recoverypassword option
+
+### Detecting bitlocker
+Any time you see FVE in file name or file hex, its encrypted
+
+### Unlock a Drive
+Windows Script Host (Script): Automation program that provides scripting abilities comparable to batch files
+
+Unlock a drive with cscript command, leaving the master key in the clear by using these commands
+* cscript manage-bdg.wsd unlock c:
+* cscript manage-bdg.wsf autounlock enable c:
+
+### Breaking bitlocker
+First make an offline full disk image
+Recover the password 
+* Booting live, use Bitlocker control panel, record password
+Use a program to unlock the encrypted image
+* Dislocker
+* Arsenal Image Mounter
+* EnCase
+* Libbde
