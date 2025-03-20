@@ -47,3 +47,14 @@ Use a program to unlock the encrypted image
 * Arsenal Image Mounter
 * EnCase
 * Libbde
+
+### Alternative options
+Extract the binary decryption key from the computers memory dump
+* Must be performed on a live system and unlocked!
+
+Use tools to grab Memory dump
+* FTK Imager
+* Belkasoft Live RAM Capturer.
+* etc
+
+Use Elcomsolft Forensic Disk Decryptor to load the RAM image, locate and extract the bitlocker decrpytion key, and use that key to either mount the encrypted volume or decrypt it for offline analysis
