@@ -6,5 +6,6 @@ Bitlocker also requires that the user enter a password or pin to access the data
 Full VOlume Encryption by microsoft
 * Method for encrypting a single partition
 * FUll Disk Encryption leaves parts of the disk unencrypted
+
 Encrypts data with either 128-bit or 256-bit AES
 * Symmetric Key Algorithm 
