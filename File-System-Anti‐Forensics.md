@@ -36,3 +36,5 @@ Windows will only copy the content of the file, not the un-allocated file slack 
 Slacker hides data in slack space
 * Works with NTFS volumes only
 * Features file obfuscation and pseudo-random data scatter
+
+![image](https://github.com/user-attachments/assets/1fcd1a02-d2e5-4b71-a80b-fc683df945ea)
