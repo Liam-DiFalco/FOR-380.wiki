@@ -49,3 +49,17 @@ Deleting a file then creating a new file with the same name within a very limite
 
 The file system entry for the old file will be reused by the new file
 
+
+### NTFS Alternate Data Stream
+
+Every file has a single $Data stream by default, but NTFS allows multiple data streams
+
+![image](https://github.com/user-attachments/assets/94cdecb8-bfef-4825-ad50-55d5266012f8)
+
+A place to store (Hide) data, which is not displayed by Windows Explorer or command line 'dir' view.
+
+Intended to store extra file metadata
+* Used by outlook, IE, AV programs, etc
+
+Exploited by malware to hide malicious tools
+
