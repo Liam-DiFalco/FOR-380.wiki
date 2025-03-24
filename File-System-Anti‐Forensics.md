@@ -37,10 +37,12 @@ Slacker hides data in slack space
 * Works with NTFS volumes only
 * Features file obfuscation and pseudo-random data scatter
 
+```
 ![image](https://github.com/user-attachments/assets/1fcd1a02-d2e5-4b71-a80b-fc683df945ea)
-
+```
+```
 ![image](https://github.com/user-attachments/assets/9651c0c8-94b3-4fa2-8637-deb2d9a87f0b)
-
+```
 
 ### NTFS File System Tunneling
 
