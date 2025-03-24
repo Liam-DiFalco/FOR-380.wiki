@@ -25,7 +25,14 @@ Step 2: Use diskpart to list and remove volumes
 
 ### Hiding data in slack space
 
-* Slack space = extra allocated (unused) space in files
+* **Slack space** = extra allocated (unused) space in files
 
 ![image](https://github.com/user-attachments/assets/cfbe3bea-b8db-4bc4-96e6-4e644a5569c6)
 
+Windows will only copy the content of the file, not the un-allocated file slack space
+
+**Slacker**
+
+Slacker hides data in slack space
+* Works with NTFS volumes only
+* Features file obfuscation and pseudo-random data scatter
