@@ -11,5 +11,15 @@ NTFS
 * 
 
 
-
 ### Hiding a volume
+
+* Remove drive letter (mount point) using Disk Management
+
+Step 1: Click remove to remove drive letter assignment
+Step 2: Use diskpart to list and remove volumes
+
+### Hiding data in slack space
+
+* Slack space = extra allocated (unused) space in files
+![image](https://github.com/user-attachments/assets/cfbe3bea-b8db-4bc4-96e6-4e644a5569c6)
+
