@@ -38,3 +38,13 @@ Slacker hides data in slack space
 * Features file obfuscation and pseudo-random data scatter
 
 ![image](https://github.com/user-attachments/assets/1fcd1a02-d2e5-4b71-a80b-fc683df945ea)
+
+![image](https://github.com/user-attachments/assets/9651c0c8-94b3-4fa2-8637-deb2d9a87f0b)
+
+
+### NTFS File System Tunneling
+
+Deleting a file then creating a new file with the same name within a very limited timeframe, will preserve the creation time of the old file and get used by the new one.
+
+The file system entry for the old file will be reused by the new file
+
