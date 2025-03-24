@@ -42,6 +42,8 @@ Slacker hides data in slack space
 
 ![image](https://github.com/user-attachments/assets/9651c0c8-94b3-4fa2-8637-deb2d9a87f0b)
 
+![image](https://github.com/user-attachments/assets/2f0dcd60-f292-4832-8cb3-b4ba73ca49a5)
+
 
 ### NTFS File System Tunneling
 
