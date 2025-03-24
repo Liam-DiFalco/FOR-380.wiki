@@ -8,8 +8,13 @@ NTFS
 * NTFS file tunneling
 * Alternate data streams
 * time stomp 
-* 
+* Extrended Attributes
 
+Hiding Files
+
+File System Recovery
+
+Encrypted File Systems: EFS, VeraCrypt, etc
 
 ### Hiding a volume
 
