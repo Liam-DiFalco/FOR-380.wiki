@@ -63,3 +63,22 @@ Intended to store extra file metadata
 
 Exploited by malware to hide malicious tools
 
+![image](https://github.com/user-attachments/assets/95e8741c-dd30-4ae0-894a-97e9f8342761)
+
+**Veiwing AD streams**
+
+When internet explorer downloads a file, it creates a stream containing the zone information for that files origin.
+
+![image](https://github.com/user-attachments/assets/0fda67c4-4f57-4209-8cc2-541bcc7c43b7)
+
+**Running an exe from ADS**
+
+ Running an exe directly is diabled in windows 7
+However, windows can be tricked using a symbolic link
+* Step 1 - Create a txt file
+* Step 2 - Add an exe file as an ADS to the txt file (use type)
+* Step 3 - Create a symbolic Link (using mlink)
+* Step 4 - Call the symbolic link as you would for any normal exe file.
+
+![image](https://github.com/user-attachments/assets/a115d1ea-84c7-4846-be48-b89e46722cf2)
+
