@@ -23,3 +23,8 @@ If the 0x10 timestamp appears to occur before a 0x30 $MFT timestamp
 If you find context inconsistency in the timestamp of a file relating to its name, parent folder and other details
 * USNjrnl
 * 
+
+
+0x10 -
+
+0x30 - file name attributes
