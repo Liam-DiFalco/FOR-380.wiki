@@ -17,7 +17,7 @@
 * Disk Formatting 
   * The only thing that you do when formatting is file information like its location and name, but not the actual data.
   * You cannot recover with the Backup of File System info
-  * You can recover with carving. 
+  * You can recover individual files with carving. 
 
 * Disk Wiping
   * There is not anything to be recovered.
